@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizador de repuestos</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Taller</legend>
+            <label for="nombre-taller">Nombre del Taller:</label>
+            <input type="text" required id="nombre-taller" name="nombre-taller">
+             <label for="direccion-taller">Dirección Taller:</label>
+            <input type="text" required id="direccion-taller" name="direccion-taller">
+        </fieldset>
+        <fieldset>
+            <legend>Cliente</legend>
+            <label for="nombre-cliente">Nombre Cliente:</label>
+            <input type="text" required id="nombre-cliente" name="nombre-cliente">
+             <label for="dni-cliente">DNI:</label>
+            <input type="text" inputmode="numeric" required id="dni-cliente" name="dni-cliente">
+            <label for="tel-cliente">Teléfono:</label>
+            <input type="tel" required id="tel-cliente" name="tel-cliente">
+        </fieldset>
+        
+        <fieldset>
+            <legend>Equipo</legend>
+            <label for="marca">Marca:</label>
+            <input type="text" id="marca" name="marca" required>
+            <label for ="modelo">Modelo:</label>
+            <input type="text" id="modelo" name="modelo" required>
+            <label for="descripcion">Descripción de la falla:</label>
+            <textarea id="descripcion" required placeholder="Describí la falla" name="descripcion"></textarea>
+        </fieldset>
+       
+    </form>
+
+
+
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
